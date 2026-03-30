@@ -6,204 +6,213 @@ screen = turtle.Screen()
 t= turtle.Turtle()
 t.hideturtle()
 
-#Bandeira da Nigéria
-
-def bandeiraNigéria():
-    screen.title('Bandeira da Nigéria')
-    t.speed(8) 
+def desenhar_circulo(x, y, raio, color):
     t.pu()
-    t.goto(-100, 100)
+    t.goto(x,y)
     t.pd()
-    t.color('green')
+
     t.begin_fill()
+    t.fillcolor(color)
+    t.circle(raio)
+    t.end_fill()
+
+def desenha_retangulo(x, y, larg, alt, color):
+    t.pu()
+    t.goto(x,y)
+    t.pd()
+
+    t.begin_fill()
+    t.fillcolor(color)
     for _ in range(2):
-        t.fd(75)
+        t.fd(larg)
         t.rt(90)
-        t.fd(200)
+        t.fd(alt)
         t.rt(90)
     t.end_fill()
-    
-    t.pu()
-    t.goto(100, 100)
-    t.pd()
-    t.color('green')
-    t.begin_fill()
-    for _ in range(2):
-        t.fd(75)
-        t.rt(90)
-        t.fd(200)
-        t.rt(90)
-    t.end_fill() 
-    t.hideturtle()
+#Bandeira da Itália
+#Cores:#009246,white,#CE2B37
+def Itália ():
+    desenha_retangulo(-200, 200, 50, 100, '#009246')
+    desenha_retangulo(-150, 200, 50, 100, 'white')
+    desenha_retangulo(-100, 200, 50, 100, '#CE2B37')
 
 #Bandeira da Polônia
-def BandeiradaPolônia():
-     screen.title('Bandeira da Nigéria')
-     t.speed(8)
-     t.pu()
-     t.goto(100,100)
-     t.pd()
-     t.color('red')
-     t.begin_fill()
-     for _ in range(2):
-         t.fd(100)
-         t.rt(90)
-         t.fd(200)
-         t.rt(90)
-     t.end_fill()
-     t.pu()
-     t.goto(100, 100)
-     t.pd()
-     t.color('black')
-     for _ in range(2):
-         t.fd(200)
-         t.rt(90)
-         t.fd(200)
-         t.rt(90)
-     t.hideturtle()
+#Cores:white,#DC153C
+def Polônia():
+    desenha_retangulo(-200, 200, 200, 100, 'white')
+    desenha_retangulo(-200, 100, 200, 100, '#DC153C')
 
-#Bandeira do Taujiquistão
+#Bandeira Belgica
+#Cores:#000000,#FDDA25,#EF3340
+def Belgica():
+    desenha_retangulo(-200, 200, 50, 100, '#000000')
+    desenha_retangulo(-150, 200, 50, 100, '#FDDA25')
+    desenha_retangulo(-100, 200, 50, 100, '#EF3340')
 
-def retangulo1():
-    t.pu()
-    t.goto(-100, 300)
-    t.pd()
-    t.fillcolor('red')
-    t.begin_fill()
-    for _ in range(2):
-        t.fd(100)
-        t.rt(90)
-        t.fd(50)
-        t.rt(90)
-    t.end_fill()
-    t.pu()
-
-def retangulo2():
-    t.pu()
-    t.goto(-100,250)
-    t.pd()
-    t.fillcolor('white')
-    t.begin_fill()
-    for _ in range(2):
-        t.fd(100)
-        t.rt(90)
-        t.fd(50)
-        t.rt(90)
-    t.end_fill()
-    t.pu()
-
-def retangulo3():
-        t.pu()
-        t.goto(-100,200)
-        t.pd()
-        t.fillcolor('green')
-        t.begin_fill()
-        for _ in range(2):
-            t.fd(100)
-            t.rt(90)
-            t.fd(50)
-            t.rt(90)
-        t.end_fill()
-        t.pu()
-
-
-
-retangulo1()
-retangulo2()
-retangulo3()
-
-#Coroa 
-t.pu()
-t.goto(-78, 215)
-t.pd()
-t.color("#FFDE00")
-t.begin_fill()
-
-for _ in range(2):
-    t.setheading(90)
-    t.fd(30) 
-    t.rt(150)
-    t.fd(20)
-    t.lt(120)
-    t.fd(20)
-    t.rt(150)
-    t.fd(30)
-t.end_fill() 
-
-#Estrelas
-posestrelas=[(-95, 220), (-80, 240), (-80, 240), (-60, 243), (-30, 240), (-15, 220), (-10, 220)]
-for pos in posestrelas:
-    t.pu()
-    t.goto(pos)
-    t.pd
-    t.dot(8)
-t.hideturtle()
-
-
-
-
-#Belgica
-def retangulo4():
-    t.pu()
-    t.goto(-100, 300)
-    t.pd()
-    t.fillcolor('black')
-    t.begin_fill()
-    for _ in range(2):
-        t.fd(150)
-        t.rt(90)
-        t.fd(100)
-        t.rt(90)
-    t.end_fill()
-
-def retangulo5():
-    t.pu()
-    t.goto(-50,300)
-    t.pd()
-    t.fillcolor('yellow')
-    t.begin_fill()
-    for _ in range(2):
-        t.fd(150)
-        t.rt(90)
-        t.fd(100)
-        t.rt(90)
-    t.end_fill()
-
-def retangulo6():
-        t.pu()
-        t.goto(0,300)
-        t.pd()
-        t.fillcolor('red')
-        t.begin_fill()
-        for _ in range(2):
-            t.fd(150)
-            t.rt(90)
-            t.fd(50)
-            t.rt(90)
-        t.end_fill()
+#Bandeira da Bulgária
+#Cores:white,#01966E,#D62512
+def Bulgária():
+    desenha_retangulo(-200, 200, 300, 100, 'white')
+    desenha_retangulo(-200, 100, 300, 100, '#01966E')
+    desenha_retangulo(-200, 0, 300, 100, '#D62512')
     
+
+#Bandeira da Austria
+#Cores:#C8112E, white
+def Austria():
+    desenha_retangulo(-200, 200, 300, 100, '#C8112E')
+    desenha_retangulo(-200, 100, 300, 100, 'white')
+    desenha_retangulo(-200, 0, 300, 100, '#C8112E')
+
+
+#Bandeira da Rússia
+#Cores:white, #0039A6, #D52B1E
+def Rússia():
+    desenha_retangulo(-200, 200, 300, 100, 'white')
+    desenha_retangulo(-200, 100, 300, 100, '#0039A6')
+    desenha_retangulo(-200, 0, 300, 100, '#D52B1E')
+
+#Bandeira da Alemanha
+#Cores: #000000, #DD0000, #FFCE01
+def Alemanha():
+    desenha_retangulo(-200, 200, 300, 100, '#000000')
+    desenha_retangulo(-200, 100, 300, 100, '#DD0000')
+    desenha_retangulo(-200, 0, 300, 100, '#FFCE01')
+
+#Bandeira de Chade
+#Cores:#002664, #FECB00, #C60B30
+def Chade():
+    desenha_retangulo(-200, 200, 50, 100, '#002664')
+    desenha_retangulo(-150, 200, 50, 100, '#FECB00')
+    desenha_retangulo(-100, 200, 50, 100, '#C60B30')
+
+
+#Bandeira da França
+#Cores:#012153, white, #D00921
+def França():
+    desenha_retangulo(-200, 200, 50, 100, '#012153')
+    desenha_retangulo(-150, 200, 50, 100, 'white')
+    desenha_retangulo(-100, 200, 50, 100, '#D00921')
+
+#Bandeira da Holanda
+#Cores:#A91B27, white, #204487
+def Holanda():
+    desenha_retangulo(-200, 200, 300, 100, '#A91B27')
+    desenha_retangulo(-200, 100, 300, 100, 'white')
+    desenha_retangulo(-200, 0, 300, 100, '#204487')
+#Bandeira do Iêmen
+#Cores:#CE1126, white, #000000
+def Iêmen():
+    desenha_retangulo(-200, 200, 300, 100, '#CE1126')
+    desenha_retangulo(-200, 100, 300, 100, 'white')
+    desenha_retangulo(-200, 0, 300, 100, '#000000')
+
+
+#Bandeira da Colômbia
+#Cores:#FFCD01, #003087, #C8112E
+def Colômbia():
+    desenha_retangulo(-200, 200, 300, 120, '#FFCD01')
+    desenha_retangulo(-200, 80, 300, 100, '#003087')
+    desenha_retangulo(-200, 0, 300, 100, '#C8112E')
+
+
+#Bandeira do Gabão
+#Cores:#019E60, #FCD215, #3A76C4
+def Gabão():
+    desenha_retangulo(-200, 200, 300, 100, '#019E60')
+    desenha_retangulo(-200, 100, 300, 100, '#FCD215')
+    desenha_retangulo(-200, 0, 300, 100, '#3A76C4')
+
+
+#Bandeira da Ucrânia
+#Cores:#0157B7, #FFD701
+def Ucrãnia():
+    desenha_retangulo(-200, 200, 300, 100, '#0157B7')
+    desenha_retangulo(-200, 100, 300, 100, '#FFD701')
+
+#Bandeira da Armênia
+#Cores:#D90012, #0033A0, #F2A800
+def Armênia():
+    desenha_retangulo(-200, 200, 300, 100, '#D90012')
+    desenha_retangulo(-200, 100, 300, 100, '#0033A0')
+    desenha_retangulo(-200, 0, 300, 100, '#F2A800')
+
+
+#Bandeira da Irlanda
+#Cores:#179B62, white, #FF883D
+def Irlanda():
+    desenha_retangulo(-200, 200, 50, 100, '#179B62')
+    desenha_retangulo(-150, 200, 50, 100, 'white')
+    desenha_retangulo(-100, 200, 50, 100, '#FF883D')
+    
+#Bandeira de Mónaco
+#Cores:#C71126, white
+def Mónaco():
+    desenha_retangulo(-200, 200, 200, 100, '#C71126')
+    desenha_retangulo(-200, 100, 200, 100, 'white')
+#Bandeira da Bangladesh
+#Cores:#006747, #DA291C
+def Bangladesh():
+    desenha_retangulo(-200, 200, 300, 150, '#006747')
+    desenhar_circulo(-50, 110, 25, '#DA291C')
+ 
+#Bandeira da Nigéria
+#Cores:#008751, white
+def Nigéria():
+    desenha_retangulo(-200, 200, 50, 100, '#008751')
+    desenha_retangulo(-150, 200, 50, 100, 'white')
+    desenha_retangulo(-100, 200, 50, 100, '#008751')
+
+#Bandeira da Japão
+#Cores:white, #BC002C
+def Japão():
+    desenha_retangulo(-200, 200, 300, 150, 'white')
+    desenhar_circulo(-50, 110, 25, '#BC002C')
+
+#----------------------------------------------------------
+
+Japão()
+sleep(5)
 t.clear()
-retangulo4()
-retangulo5()
-retangulo6()
+Polônia()
+sleep(5)
 t.clear()
-BandeiradaPolônia()
+Belgica()
+sleep(5)
 t.clear()
-bandeiraNigéria()
+Bulgária()
+sleep(5)
+t.clear()
+Austria()
+sleep(5)
+t.clear()
+Rússia()
+sleep(5)
+t.clear()
+Alemanha()
+sleep(5)
+t.clear()
+Chade()
+sleep(5)
+t.clear()
+França()
+sleep(5)
+t.clear()
+Holanda()
+sleep(5)
+t.clear()
+Colômbia()
+sleep(5)
+t.clear()
 
+sleep(5)
+t.clear()
 
+sleep(5)
+t.clear()
 
-
-
-
-
-
-
-
-
-
-
-
+sleep(5)
+t.clear()
 
 
 
