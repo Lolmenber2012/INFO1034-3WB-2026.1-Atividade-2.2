@@ -29,6 +29,80 @@ def desenha_retangulo(x, y, larg, alt, color):
         t.fd(alt)
         t.rt(90)
     t.end_fill()
+
+def desenhar_coroa(x, y):
+    t.pu()
+    t.goto(x,y)
+    t.pd()
+
+    t.begin_fill()
+    t.fillcolor('#DFCC03')
+    
+    for _ in range(3):
+        t.fd(40)
+        t.left(120)
+    t.setposition(-65, y)
+    for _ in range(3):
+        t.fd(40)
+        t.left(120)
+    t.setposition(-25, y)
+    for _ in range(3):
+        t.fd(40)
+        t.left(120)
+
+
+            
+    
+        
+    t.end_fill()     
+
+
+
+def desenhar_estrelas(x,y):
+    t.pu()
+    t.goto(x,y)
+    t.pd
+    t.begin_fill()
+    t.fillcolor('gold')
+
+    for i in range(5):
+        t.fd(10)
+        t.right(144)
+    
+    t.setposition(x+5, y+20)
+    for i in range(5):
+                t.fd(10)
+                t.right(144)
+                
+    t.setposition(x+11, y+15)
+    for i in range(5):
+                t.fd(10)
+                t.right(144)
+                
+    t.setposition(x+17, y+15)
+    for i in range(5):
+                t.fd(10)
+                t.right(144)
+                
+    t.setposition(x+23, y-20)
+    for i in range(5):
+                t.fd(10)
+                t.right(144)
+    t.end_fill()
+
+
+    
+
+   
+
+   
+
+
+
+
+
+
+
 #Bandeira da Itália
 #Cores:#009246,white,#CE2B37
 def Itália ():
@@ -169,50 +243,76 @@ def Japão():
     desenha_retangulo(-200, 200, 300, 150, 'white')
     desenhar_circulo(-50, 110, 25, '#BC002C')
 
-#----------------------------------------------------------
+#Bandeira do Tajaquistão
+#Cores:#CD0001, white, #026701, #DFCC03
+def Tajaquistão():
+    desenha_retangulo(-200, 200, 300, 100, '#CD0001')
+    desenha_retangulo(-200, 100, 300, 100, 'white')
+    desenha_retangulo(-200, 0, 300, 100, '#026701')
+    desenhar_coroa(-105, 50)
+    desenhar_estrelas(-115, 45)
 
-Japão()
-sleep(5)
+#BPgi
+#----------------------------------------------------------
+t.speed(0)
+Itália()
+sleep(2)
 t.clear()
 Polônia()
-sleep(5)
+sleep(2)
 t.clear()
 Belgica()
-sleep(5)
+sleep(2)
 t.clear()
 Bulgária()
-sleep(5)
+sleep(2)
 t.clear()
 Austria()
-sleep(5)
+sleep(2)
 t.clear()
 Rússia()
-sleep(5)
+sleep(2)
 t.clear()
 Alemanha()
-sleep(5)
+sleep(2)
 t.clear()
 Chade()
-sleep(5)
+sleep(2)
 t.clear()
 França()
-sleep(5)
+sleep(2)
 t.clear()
 Holanda()
-sleep(5)
+sleep(2)
 t.clear()
 Colômbia()
-sleep(5)
+sleep(2)
 t.clear()
-
-sleep(5)
+Gabão()
+sleep(2)
 t.clear()
-
-sleep(5)
+Ucrãnia()
+sleep(2)
 t.clear()
-
-sleep(5)
+Armênia()
+sleep(2)
 t.clear()
+Irlanda()
+sleep(2)
+t.clear()
+Mónaco()
+sleep(2)
+t.clear()
+Bangladesh()
+sleep(2)
+t.clear()
+Nigéria()
+sleep(2)
+t.clear()
+Japão()
+sleep(2)
+t.clear()
+Tajaquistão()
 
 
 
